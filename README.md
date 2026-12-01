@@ -4,7 +4,7 @@ Welcome to my SQL portfolio, where I share hands-on exploratory data analysis an
 Feel free to connect with me via: 
 LinkedIn [Suleyman Alp Katar](https://www.linkedin.com/in/s-alp-katar/), Email: [suleymanalpkatar@outlook.com](mailto:suleymanalpkatar@outlook.com)
 
-- ## Tools Used
+## Tools Used
 - **PostgreSQL**: Querying, exploring, and analyzing multi-table relational warehouse datasets[cite: 1, 2, 3, 4, 5].
 - **Beekeeper Studio**: Writing, testing, and organizing modular SQL scripts and validation checks.
 
