@@ -1,11 +1,11 @@
 # SQL & Data Analytics Portfolio
-Welcome to my SQL portfolio, where I share hands-on exploratory data analysis and business reporting projects built on multi-table relational datasets. Drawing on two years of experience in digital marketing and a transition into data analytics, I focus on structuring clear business questions, validating table granularity before joining, and translating raw operational data into reliable metrics across sales, customers, products, suppliers, and store operations[cite: 1, 2, 3, 4, 5].
+Welcome to my SQL portfolio, where I share hands-on exploratory data analysis and business reporting projects built on multi-table relational datasets. Drawing on two years of experience in digital marketing and a transition into data analytics, I focus on structuring clear business questions, validating table granularity before joining, and translating raw operational data into reliable metrics across sales, customers, products, suppliers, and store operations.
 
 Feel free to connect with me via: 
 LinkedIn [Suleyman Alp Katar](https://www.linkedin.com/in/s-alp-katar/), Email: [suleymanalpkatar@outlook.com](mailto:suleymanalpkatar@outlook.com)
 
 ## Tools Used
-- **PostgreSQL**: Querying, exploring, and analyzing multi-table relational warehouse datasets[cite: 1, 2, 3, 4, 5].
+- **PostgreSQL**: Querying, exploring, and analyzing multi-table relational warehouse datasets.
 - **Beekeeper Studio**: Writing, testing, and organizing modular SQL scripts and validation checks.
 
 ## Table of Contents
@@ -26,14 +26,14 @@ A closer look at how grain isolation keeps store revenue and payroll metrics acc
 ### Skills Demonstrated:
 ### SQL Querying & Data Integrity
 
-- Multi-Table Joins & Grain Isolation: Using Common Table Expressions (CTEs) to aggregate metrics at their proper table grain before joining, preventing many-to-many row multiplication and join fan-out[cite: 5].
-- Ranking & Window Functions: Applying window functions such as `DENSE_RANK()` alongside `GROUP BY` aggregations to evaluate top and bottom performers across customers, products, categories, and suppliers[cite: 5].
-- Safe Arithmetic & Edge-Case Handling: Using `NULLIF`, `COALESCE`, explicit `::numeric` type casting, and `LEFT JOIN` validation checks to avoid division-by-zero errors, integer truncation, and silent `NULL` dropouts[cite: 4, 5].
-- Executive KPI Consolidation: Combining standalone metrics into unified summary reports with `UNION ALL` and structured date-boundary filtering[cite: 3, 4].
+- Multi-Table Joins & Grain Isolation: Using Common Table Expressions (CTEs) to aggregate metrics at their proper table grain before joining, preventing many-to-many row multiplication and join fan-out.
+- Ranking & Window Functions: Applying window functions such as `DENSE_RANK()` alongside `GROUP BY` aggregations to evaluate top and bottom performers across customers, products, categories, and suppliers.
+- Safe Arithmetic & Edge-Case Handling: Using `NULLIF`, `COALESCE`, explicit `::numeric` type casting, and `LEFT JOIN` validation checks to avoid division-by-zero errors, integer truncation, and silent `NULL` dropouts.
+- Executive KPI Consolidation: Combining standalone metrics into unified summary reports with `UNION ALL` and structured date-boundary filtering.
 
 ### Analytical Skills
-- Data Quality Auditing: Investigating anomalies—such as unmatched paid orders lacking line items or inflated headcount from `store_id` joins—and documenting table cardinality directly inside SQL scripts[cite: 5].
-- Business-Focused EDA: Organizing exploratory workflows progressively from schema and dimension checks to date boundaries, core business measures, and entity-level performance analysis[cite: 1, 2, 3, 4, 5].
+- Data Quality Auditing: Investigating anomalies—such as unmatched paid orders lacking line items or inflated headcount from `store_id` joins—and documenting table cardinality directly inside SQL scripts.
+- Business-Focused EDA: Organizing exploratory workflows progressively from schema and dimension checks to date boundaries, core business measures, and entity-level performance analysis.
 
 ### Contact
 Feel free to connect with me via: 
